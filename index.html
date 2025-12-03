@@ -3,163 +3,53 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Amazing Branding – Portfolio</title>
+    <title>Netflix - 인기 영화</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
   </head>
   <body>
-    <div class="page">
-      <aside class="side-brand"></aside>
+    <!-- 헤더 -->
+    <header class="header">
+      <div class="header-container">
+        <div class="logo">
+          <svg width="111" height="30" viewBox="0 0 111 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M105.062 14.28L111 0H100.896L95.682 11.16L90.468 0H80.364L86.302 14.28L80.364 28.56H90.468L95.682 17.4L100.896 28.56H111L105.062 14.28ZM66.5706 0L76.8774 28.56H67.1226L64.6944 21.84H57.3056L54.8774 28.56H45.1226L55.4294 0H66.5706ZM61.0002 7.56L58.0002 16.8H63.0002L60.0002 7.56H61.0002ZM44.8 0H35.2L28.8 14.28L22.4 0H12.8L12.8 28.56H17.6L17.6 10.92L23.2 23.52H24.8L30.4 10.92V28.56H35.2L35.2 0H44.8ZM0 0V28.56H4.8V0H0Z" fill="#E50914"/>
+          </svg>
+        </div>
+        <nav class="nav">
+          <a href="#" class="nav-link active">홈</a>
+          <a href="#" class="nav-link">시리즈</a>
+          <a href="#" class="nav-link">영화</a>
+          <a href="#" class="nav-link">NEW! 요즘 대세 콘텐츠</a>
+          <a href="#" class="nav-link">내가 찜한 콘텐츠</a>
+        </nav>
+      </div>
+    </header>
 
-      <main class="hero">
-        <section class="hero-card">
-          <div class="hero-inner">
-            <header class="hero-header">
-              <nav class="hero-nav">
-                <span class="nav-logo">az</span>
-                <div class="nav-links">
-                  <a href="#work">PROPERTY CATEGORIES</a>
-                  <a href="#about">ABOUT</a>
-                  <a href="#contact">CONTACT</a>
-                </div>
-              </nav>
-            </header>
+    <!-- 히어로 섹션 (큰 배너) -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">인기 영화</h1>
+        <p class="hero-description">지금 가장 인기 있는 영화들을 만나보세요</p>
+      </div>
+      <div class="hero-gradient"></div>
+    </section>
 
-            <div class="hero-content">
-              <div class="hero-left">
-                <div class="hero-index">
-                  <span class="index-number">1</span>
-                  <span class="index-total">/3</span>
-                </div>
-                <div class="hero-text">
-                  <h1 class="hero-title">
-                    <span class="title-line-1">Real Estate Agent</span><br />
-                    Gwang An Lee<br />
-                    Busan
-                  </h1>
-                  <p class="hero-description">
-                    광안리 최고의 중개를 보여드립니다.
-                  </p>
-                  <a href="#work" class="hero-cta">View projects</a>
-                </div>
-              </div>
+    <!-- 영화 목록 섹션 -->
+    <main class="main-content">
+      <section class="movies-section">
+        <h2 class="section-title">인기 영화</h2>
+        <div class="movies-container" id="moviesContainer">
+          <!-- 영화 카드들이 여기에 동적으로 추가됩니다 -->
+          <div class="loading">영화를 불러오는 중...</div>
+        </div>
+      </section>
+    </main>
 
-              <div class="hero-right">
-                <div class="hero-photo-frame">
-                  <div class="hero-photo-overlay"></div>
-                </div>
-              </div>
-            </div>
-
-            <footer class="hero-footer">
-              <span class="footer-label">Scroll</span>
-              <div class="footer-line"></div>
-              <span class="footer-page">01</span>
-            </footer>
-          </div>
-        </section>
-
-        <section id="work" class="section section-work">
-          <h2>Property Categories</h2>
-          <div class="work-carousel">
-            <div class="work-grid">
-            <article class="work-card">
-              <span class="work-tag">상가</span>
-              <h3>Commercial</h3>
-              <p>
-                광안리 인근 상가 및 테라스 상권을 분석해 안정적인
-                투자와 임대를 돕습니다.
-              </p>
-            </article>
-            <article class="work-card">
-              <span class="work-tag">주택</span>
-              <h3>Residential</h3>
-              <p>
-                오션뷰 아파트부터 단독·다가구 주택까지
-                라이프스타일에 맞는 집을 제안합니다.
-              </p>
-            </article>
-            <article class="work-card">
-              <span class="work-tag">토지</span>
-              <h3>Land</h3>
-              <p>
-                개발 가능성, 인허가, 시세 흐름을 함께 검토해
-                장기적인 토지 포트폴리오를 설계합니다.
-              </p>
-            </article>
-            <article class="work-card">
-              <span class="work-tag">사무실</span>
-              <h3>Office</h3>
-              <p>
-                스타트업, 소규모 스튜디오, 전문직 오피스까지
-                업무 효율이 높은 공간을 매칭합니다.
-              </p>
-            </article>
-            <article class="work-card">
-              <span class="work-tag">공장</span>
-              <h3>Factory</h3>
-              <p>
-                물류·생산 라인을 고려한 공장 및 창고 매물을
-                입지, 접근성, 비용 관점에서 검토합니다.
-              </p>
-            </article>
-            <article class="work-card">
-              <span class="work-tag">빌딩</span>
-              <h3>Building</h3>
-              <p>
-                수익형 빌딩, 꼬마빌딩 매입·운영 전략을
-                수익률 중심으로 컨설팅합니다.
-              </p>
-            </article>
-            </div>
-            <button class="work-arrow work-arrow-left" type="button">&#10094;</button>
-            <button class="work-arrow work-arrow-right" type="button">&#10095;</button>
-          </div>
-        </section>
-
-        <section id="about" class="section section-about">
-          <div class="about-inner">
-            <h2>About</h2>
-            <p>
-              브랜드의 첫인상을 만드는 디자이너이자 프론트엔드 개발자입니다.
-              인상적인 비주얼과 직관적인 인터랙션을 결합해, 한 번에 기억되는
-              디지털 경험을 만듭니다.
-            </p>
-          </div>
-        </section>
-
-        <section id="contact" class="section section-contact">
-          <div class="contact-inner">
-            <h2>Contact</h2>
-            <p>협업이나 의뢰, 방문 상담은 아래 연락처와 위치를 참고해주세요.</p>
-            <a href="mailto:hello@example.com" class="contact-link">
-              hello@example.com
-            </a>
-            <div class="contact-map">
-              <div class="map-wrapper">
-                <!-- Naver Map embed: 남천서로 19번길 9 검색 결과 -->
-                <iframe
-                  title="Office location - 남천서로 19번길 9"
-                  src="https://map.naver.com/v5/search/%EB%82%A8%EC%B2%9C%EC%84%9C%EB%A1%9C19%EB%B2%88%EA%B8%B8%209"
-                  allowfullscreen
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                ></iframe>
-              </div>
-              <p class="map-caption">주소: 남천서로 19번길 9</p>
-            </div>
-          </div>
-        </section>
-      </main>
-    </div>
+    <!-- 푸터 -->
+    <footer class="footer">
+      <p>&copy; 2024 Netflix Clone. TMDB API를 사용합니다.</p>
+    </footer>
 
     <script src="script.js"></script>
   </body>
 </html>
-
-
